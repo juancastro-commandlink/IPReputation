@@ -175,3 +175,14 @@ cython_debug/
 iprepapp/driver_configs.json
 driver_configs.json
 
+
+# IPRep NG
+.venv_ng/
+iprep_ng/instance/
+iprep_ng/output/*.cdb
+iprep_ng/output/*.tmp
+tools/.iprep_md5
+tools/wazuh_pull.log
+tools/.env
+PROPOSAL_tmp.html
+.claude/

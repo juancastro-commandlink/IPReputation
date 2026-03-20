@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ipsum",
+    "name": "stamparm/ipsum",
+    "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
+    "type": "ip",
+    "format": "plaintext_ip_with_comments",
+    "enabled": true,
+    "ttl_days": 10,
+    "description": "Aggregated daily IP blocklist compiled from 30+ public sources. GitHub-hosted, no auth required."
+  },
+  {
+    "id": "feodo",
+    "name": "Feodo Tracker C2 Blocklist",
+    "url": "https://feodotracker.abuse.ch/downloads/ipblocklist.txt",
+    "type": "ip",
+    "format": "plaintext_ip_with_comments",
+    "enabled": true,
+    "ttl_days": 7,
+    "description": "Botnet C2 server IPs tracked by abuse.ch Feodo Tracker. No auth required."
+  },
+  {
+    "id": "spamhaus_drop",
+    "name": "Spamhaus DROP",
+    "url": "https://www.spamhaus.org/drop/drop.txt",
+    "type": "ip",
+    "format": "spamhaus_drop",
+    "enabled": true,
+    "ttl_days": 14,
+    "description": "Spamhaus Don't Route Or Peer list \u2014 hijacked/leased netblocks used for spam/malware. CIDR ranges."
+  },
+  {
+    "id": "spamhaus_edrop",
+    "name": "Spamhaus EDROP",
+    "url": "https://www.spamhaus.org/drop/edrop.txt",
+    "type": "ip",
+    "format": "spamhaus_drop",
+    "enabled": true,
+    "ttl_days": 14,
+    "description": "Spamhaus Extended DROP \u2014 sub-allocated netblocks controlled by criminals. CIDR ranges."
+  },
+  {
+    "id": "cins",
+    "name": "CI Army (CINS Score)",
+    "url": "http://cinsscore.com/list/ci-badguys.txt",
+    "type": "ip",
+    "format": "plaintext_ip",
+    "enabled": true,
+    "ttl_days": 3,
+    "description": "Top-scoring attack-source IPs from the Collective Intelligence Network Security score system."
+  },
+  {
+    "id": "urlhaus",
+    "name": "URLhaus Malware URLs",
+    "url": "https://urlhaus.abuse.ch/downloads/text/",
+    "type": "url",
+    "format": "plaintext_url_with_comments",
+    "enabled": true,
+    "ttl_days": 3,
+    "description": "Active malware distribution URLs tracked by abuse.ch URLhaus. No auth required."
+  },
+  {
+    "id": "openphish",
+    "name": "OpenPhish Community Feed",
+    "url": "https://openphish.com/feed.txt",
+    "type": "url",
+    "format": "plaintext_url",
+    "enabled": true,
+    "ttl_days": 3,
+    "description": "Active phishing URLs from OpenPhish community feed. No auth required."
+  },
+  {
+    "id": "phishtank",
+    "name": "PhishTank",
+    "url": "http://data.phishtank.com/data/online-valid.csv",
+    "type": "url",
+    "format": "phishtank_csv",
+    "enabled": false,
+    "ttl_days": 3,
+    "description": "Community-verified active phishing URLs. Requires free API key \u2014 register at phishtank.org/register.php. Set API key in PHISHTANK_API_KEY env var and enable this source once registered."
+  }
+]
